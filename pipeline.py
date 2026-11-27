@@ -24,4 +24,4 @@ if __name__ == "__main__":
     for r in extract(sample):
         print(r)
 
-# Is this working?
+# Is this working now?
