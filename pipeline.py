@@ -1,7 +1,7 @@
 import spacy
 import scispacy
 from scispacy.abbreviation import AbbreviationDetector
-from negspact.negation import Negex    # is there a typo??
+from negspact.negation import Negex    # is there a typo?? ent.end_char
 
 nlp = spacy.load("en_core_sci_md")
 nlp.add_pipe("abbreviation_detector")
